@@ -262,4 +262,12 @@ if(js){let T=[];const Q=()=>tb.querySelectorAll('input');replay($('xl'),()=>{if(
 const d2=$('desk2');let t3;d2.classList.add('mess');replay(d2,()=>t3=setTimeout(()=>d2.classList.remove('mess'),150),()=>{clearTimeout(t3);d2.classList.add('mess')},.35);
 $('pps').innerHTML='';replay($('pps').parentElement,()=>show(cur),()=>$('pps').innerHTML='',.35);
 if(matchMedia('(hover:hover)').matches){const h=document.querySelector('.hero');h.onpointermove=e=>{const w=h.getBoundingClientRect();$('tilt').style.transform=`rotateY(${((e.clientX-w.left)/w.width-.5)*14}deg) rotateX(${(.5-(e.clientY-w.top)/w.height)*10}deg)`};h.onpointerleave=()=>$('tilt').style.transform=''}}}
+</script>
+<script>
+/* Ташриф ҳисоби: фақат сон, шахсий маълумот юборилмайди */
+if(/(^|\.)hrmaktab\.uz$/.test(location.hostname)){const U='https://script.google.com/macros/s/AKfycbzu7GfEf7jxb52N5ou508cK3OdgjjwTVfBeu-P3jXp6Ep9kFZ3qCCUjaHy1BqLSxs6o/exec?h=',o=k=>{try{return localStorage.getItem(k)}catch(e){return null}},y=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},S=q=>{try{fetch(U+q,{mode:'no-cors',credentials:'omit',keepalive:true}).catch(()=>{})}catch(e){}},D=new Date(Date.now()+18e6).toISOString().slice(0,10);
+if(/[?&]men=1/.test(location.search))y('hm_men','1');
+if(!o('hm_men')){const A=navigator.userAgent,R=document.referrer,m=/Instagram/.test(A)||/instagram\.com/.test(R)?'ig':/FBAN|FBAV/.test(A)||/facebook\.com/.test(R)?'fb':/Telegram/.test(A)||/t\.me|telegram/.test(R)?'tg':/google\./.test(R)?'gg':'x';
+if(o('hm_k')!==D){S('k&m='+m+(o('hm_k')?'':'&y=1'));y('hm_k',D)}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('a[href*="hrmaktab_bot"]')&&o('hm_b')!==D){y('hm_b',D);S('b')}},true)}}
 </script></body></html>
